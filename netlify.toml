@@ -1,0 +1,8 @@
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "SUPABASE_URL"
+
+[functions]
+  directory = "netlify/functions"
+
+[functions."push-reminders"]
+  schedule = "* * * * *"

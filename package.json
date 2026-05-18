@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "generate-vapid": "web-push generate-vapid-keys"
+  },
+  "dependencies": {
+    "@netlify/functions": "^3.1.10",
+    "@supabase/supabase-js": "^2.49.1",
+    "web-push": "^3.6.7"
+  }
+}
